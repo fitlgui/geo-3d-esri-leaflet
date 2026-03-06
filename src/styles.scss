@@ -1,1 +1,10 @@
-/* You can add global styles to this file, and also import other style files */
+/* Importando o tema claro padrão do ArcGIS */
+@import '@arcgis/core/assets/esri/themes/light/main.css';
+
+/* Garantindo que o body ocupe toda a tela para o nosso mapa */
+html, body {
+  padding: 0;
+  margin: 0;
+  height: 100%;
+  width: 100%;
+}
